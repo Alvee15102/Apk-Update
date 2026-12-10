@@ -1,5 +1,5 @@
 {
-  "showDialog": false,
+  "showDialog": true,
   "controlByShowCount": false,
   "maxShowCount": 3,
   "title": "Update Available!",
