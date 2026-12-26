@@ -1,5 +1,5 @@
 {
-  "showDialog": true,
+  "showDialog": false,
   "controlByShowCount": false,
   "maxShowCount": 0,
   "title": "Update Available!",
@@ -9,7 +9,7 @@
   "negativeButtonUrl": "https://t.me/Test_Apk",
   "showPositiveButton": false,
   "positiveButtonText": "Thanks",
-  "showHowToUpdate": true,
+  "showHowToUpdate": false,
   "instantMode": false,
   "instantUrl": "https://t.me/Test_Apk",
   "Mode": 1,
