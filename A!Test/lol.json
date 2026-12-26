@@ -1,12 +1,19 @@
 {
-  "showDialog": false,
+  "showDialog": true,
   "controlByShowCount": false,
-  "maxShowCount": 3,
+  "maxShowCount": 0,
   "title": "Update Available!",
   "message": "New update is available, to continue in our app please update it.",
   "showNegativeButton": true,
   "negativeButtonText": "Click Here To Update",
-  "negativeButtonUrl": "https://t.me/+XVXDbe5gwaZhMWE1",
+  "negativeButtonUrl": "https://t.me/Test_Apk",
   "showPositiveButton": false,
-  "positiveButtonText": "Thanks"
+  "positiveButtonText": "Thanks",
+  "showHowToUpdate": true,
+  "instantMode": false,
+  "instantUrl": "https://t.me/Test_Apk",
+  "Mode": 1,
+  "instantDelay": "0",
+  "showToast": true,
+  "toastText": "Join the telegram channel and download the latest version 🔥"
 }
