@@ -1,5 +1,5 @@
 {
-  "showDlgEnabled": true,
+  "showDlgEnabled": false,
   "dlgControlByShowCount": false,
   "dlgMaxShowCount": 0,
   "dlgTitle": "Update Available!",
