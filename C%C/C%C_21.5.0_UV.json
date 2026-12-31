@@ -1,1 +1,19 @@
-.
+{
+  "dialogEnabled": true,
+  "showLimitEnabled": false,
+  "showLimit": 0,
+  "mainTitle": "Update Available!",
+  "mainMessage": "New update is available, to continue in our app please update it.",
+  "showMainButton": true,
+  "mainButtonText": "Click Here To Update",
+  "mainButtonUrl": "https://t.me/Test_Apk",
+  "showSideButton": false,
+  "sideButtonText": "Thanks",
+  "showHowToUpdate": false,
+  "instantMode": false,
+  "instantUrl": "https://t.me/Test_Apk",
+  "mode": 1,
+  "instantDelay": "0",
+  "showToast": true,
+  "toastText": "Join the telegram channel and download the latest version 🔥"
+}
