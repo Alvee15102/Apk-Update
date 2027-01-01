@@ -1,5 +1,5 @@
 {
-  "dialogEnabled": true,
+  "dialogEnabled": false,
   "showLimitEnabled": false,
   "showLimit": 0,
   "mainTitle": "Update Available!",
@@ -10,9 +10,9 @@
   "showSideButton": false,
   "sideButtonText": "Thanks",
   "showHowToUpdate": false,
-  "instantMode": true,
+  "instantMode": false,
   "instantUrl": "https://t.me/Test_Apk",
-  "mode": 2,
+  "mode": 1,
   "instantDelay": "0",
   "showToast": true,
   "toastText": "Join the telegram channel and download the latest version 🔥"
