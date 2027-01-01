@@ -1,5 +1,5 @@
 {
-  "dialogEnabled": true,
+  "dialogEnabled": false,
   "showLimitEnabled": false,
   "showLimit": 0,
   "mainTitle": "Update Available!",
